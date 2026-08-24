@@ -16,13 +16,13 @@
       .prompt-char { fill: #f8f8f2; }
 
       .type-char {
-        fill: #ff5555; /* whoami - Qırmızı */
+        fill: #ff3333; /* whoami - Qırmızı */
         opacity: 0;
         animation: appear 0.1s forwards;
       }
 
       .output {
-        fill: #ff5555; /* Nəticə - Qırmızı */
+        fill: #ff3333; /* Nəticə - Qırmızı */
         font-weight: bold;
         opacity: 0;
         animation: appear 0.1s forwards;
