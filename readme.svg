@@ -10,7 +10,7 @@
       }
 
       /* Rəng palitrası tənzimləmələri */
-      .prompt-user { fill: #50fa7b; font-weight: bold; } /* cyhos - Yaşıl */
+      .prompt-user { fill: #33ff00; font-weight: bold; } /* cyhos - Yaşıl */
       .prompt-host { fill: #ffffff; font-weight: bold; } /* fedora - Ağ */
       .prompt-path { fill: #bd93f9; }
       .prompt-char { fill: #f8f8f2; }
@@ -62,9 +62,9 @@
   <rect width="800" height="250" class="bg"/>
 
   <!-- macOS / Linux Pəncərə Düymələri -->
-  <circle cx="24" cy="24" r="6" fill="#ff5f56" />
-  <circle cx="44" cy="24" r="6" fill="#ffbd2e" />
-  <circle cx="64" cy="24" r="6" fill="#27c93f" />
+  <circle cx="24" cy="24" r="6" fill="#ff3333" />
+  <circle cx="44" cy="24" r="6" fill="#ffff33" />
+  <circle cx="64" cy="24" r="6" fill="#33ff00" />
   <text x="400" y="29" fill="#6272a4" font-family="'JetBrains Mono', monospace" font-size="14" text-anchor="middle">cyhos@fedora:~</text>
   <line x1="0" y1="45" x2="800" y2="45" stroke="#ffffff" stroke-opacity="0.1" stroke-width="1" />
 
